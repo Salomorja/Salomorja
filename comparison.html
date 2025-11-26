@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <link rel="stylesheet" href="https://unpkg.com/mustard-ui@latest/dist/css/mustard-ui.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTools Guide — Сравнение возможностей</title>
+  
+    <link rel="stylesheet" href="css/custom.css">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="header-container container">
+<button id="themeToggle" class="theme-btn">🌓</button>
+      <a href="index.html" class="logo" style="font-family:Lobster, cursive; font-size:32px;">DevTools Guide</a>
+      
+      
+
+<nav class="nav" id="mainNav">
+<div class="header-menu-button" id="menuBtn">☰</div>
+
+        <ul>
+          <li><a href="introduction.html">Введение</a></li>
+          <li><a href="functionality.html">Функциональность DevTools</a></li>
+          <li><a href="extensions.html">Расширения и плагины</a></li>
+          <li><a href="impact.html">Влияние DevTools и плагинов на эффективность разработки</a></li>
+          <li><a href="recommendations.html">Рекомендации для оптимизации рабочего процесса</a></li>
+          <li><a href="comparison.html">Сравнение возможностей</a></li>
+          <li><a href="tutorials.html">Видеоуроки</a></li>
+        </ul></div></div>
+      </nav>
+      
+      
+    </div>
+  </header>
+
+  <div class="page-layout container">
+    <main class="main-content">
+<div class="container">
+      <h1>Сравнение возможностей</h1>
+      <p>Функции DevTools по браузерам (2025).</p>
+
+      <table>
+        <caption>Сравнительная таблица DevTools</caption>
+        <thead>
+          <tr>
+            <th>Функция</th>
+            <th>Chrome</th>
+            <th>Firefox</th>
+            <th>Safari</th>
+            <th>Edge</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Редактор CSS</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Отладка JS</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Анализ памяти</td><td>✅</td><td>✅</td><td>⚠️</td><td>✅</td></tr>
+          <tr><td>Инспектор Flex/Grid</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Эмуляция устройств</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Поддержка WebAssembly</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Анализ производительности</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Инспектор доступности</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Работа с Service Workers</td><td>✅</td><td>✅</td><td>⚠️</td><td>✅</td></tr>
+          <tr><td>Инструменты для PWA</td><td>✅</td><td>✅</td><td>⚠️</td><td>✅</td></tr>
+          <tr><td>Анализ сетевых запросов</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Работа с IndexedDB</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Инспектор куков</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Работа с localStorage/sessionStorage</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Инструменты для отладки WebGL</td><td>✅</td><td>✅</td><td>⚠️</td><td>✅</td></tr>
+        </tbody>
+      </table>
+      <p>✅ — полная поддержка, ⚠️ — ограниченная.</p>
+    </div>
+</main>
+
+    <aside class="sidebar">
+  <div class="sidebar-inner">
+    <div class="collapsible" data-id="nav">Навигация по сайту</div>
+    <div class="content" id="navContent">
+      <ul class="sidebar-nav">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="introduction.html">Введение</a></li>
+        <li><a href="functionality.html">Функциональность DevTools</a></li>
+        <li><a href="extensions.html">Расширения и плагины</a></li>
+        <li><a href="impact.html">Влияние DevTools</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="recommendations.html">Рекомендации</a></li>
+        <li><a href="tutorials.html">Видеоуроки</a></li>
+      </ul>
+    </div>
+
+    <div class="collapsible" data-id="res">Полезные ресурсы</div>
+    <div class="content" id="resContent">
+      <ul class="sidebar-resources">
+        <li><a href="https://developer.chrome.com/docs/devtools/" target="_blank">Chrome DevTools Docs</a></li>
+        <li><a href="https://firefox-source-docs.mozilla.org/devtools-user/" target="_blank">Firefox DevTools Docs</a></li>
+        <li><a href="https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/" target="_blank">Edge DevTools Docs</a></li>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 DevTools Guide. Все права защищены.</p>
+      <ul>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 10v6M7 16V4M12 16V7"/>
+            <circle cx="18" cy="6" r="3"/>
+            <circle cx="7" cy="18" r="3"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <a href="https://vk.com/salomorja" target="_blank">VK</a>
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14"/>
+            <circle cx="12" cy="12" r="10"/>
+          </svg>
+          <a href="https://сли.рф/" target="_blank">СЛИ</a>
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <a href="mailto:kundenis3@gmail.com">kundenis3@gmail.com</a>
+        </li>
+        <li>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/burger.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

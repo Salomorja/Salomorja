@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <link rel="stylesheet" href="https://unpkg.com/mustard-ui@latest/dist/css/mustard-ui.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTools Guide — Функциональность DevTools</title>
+  
+    <link rel="stylesheet" href="css/custom.css">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="header-container container">
+<button id="themeToggle" class="theme-btn">🌓</button>
+      <a href="index.html" class="logo" style="font-family:Lobster, cursive; font-size:32px;">DevTools Guide</a>
+      
+      
+
+<nav class="nav" id="mainNav">
+<div class="header-menu-button" id="menuBtn">☰</div>
+
+        <ul>
+          <li><a href="introduction.html">Введение</a></li>
+          <li><a href="functionality.html">Функциональность DevTools</a></li>
+          <li><a href="extensions.html">Расширения и плагины</a></li>
+          <li><a href="impact.html">Влияние DevTools и плагинов на эффективность разработки</a></li>
+          <li><a href="recommendations.html">Рекомендации для оптимизации рабочего процесса</a></li>
+          <li><a href="comparison.html">Сравнение возможностей</a></li>
+          <li><a href="tutorials.html">Видеоуроки</a></li>
+        </ul></div></div>
+      </nav>
+      
+      
+    </div>
+  </header>
+
+  <div class="page-layout container">
+    <main class="main-content">
+<div class="container">
+      <h1>Функциональность DevTools в различных браузерах</h1>
+
+      <figure>
+        <img 
+          src="images/browsers.png" 
+          alt="DevTools в разных браузерах" 
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="400"
+          sizes="(max-width: 767px) 100vw, 50vw"
+          style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+      </figure>
+
+      <h2 id="browsers-comparison">Сравнение DevTools в популярных браузерах</h2>
+      <p>Современные браузеры — это не только средства для отображения веб-страниц, но и полноценные платформы для разработки, отладки и тестирования веб-приложений. Каждая из них имеет собственный набор инструментов разработчика, объединённых под общим названием DevTools, но при этом отличающихся реализацией, интерфейсом и дополнительными возможностями. Рассмотрим особенности DevTools в наиболее популярных браузерах: Google Chrome, Mozilla Firefox, Microsoft Edge, Safari и Opera.</p>
+
+      <h3>Google Chrome DevTools</h3>
+      <p>DevTools в Google Chrome считается эталонным инструментом веб-разработчика. Он развивался параллельно с самим браузером и стал стандартом де-факто для анализа и отладки сайтов.</p>
+
+      <h4>Основные особенности Chrome DevTools:</h4>
+      <ul>
+        <li><strong>Интерфейс и производительность.</strong> Chrome DevTools имеет интуитивно понятный интерфейс с множеством вкладок: Elements, Console, Network, Sources, Performance, Application, Lighthouse и др. Инструменты работают быстро, с минимальными задержками при больших объёмах данных.</li>
+        <li><strong>Панель Lighthouse.</strong> Встроенный инструмент для аудита производительности, доступности и SEO. Он анализирует сайт по множеству параметров и выдаёт рекомендации по улучшению.</li>
+        <li><strong>Remote Debugging.</strong> Chrome поддерживает удалённую отладку на мобильных устройствах (Android), что делает его незаменимым при тестировании адаптивных интерфейсов.</li>
+        <li><strong>Интеграция с Chrome DevTools Protocol.</strong> Протокол позволяет другим инструментам (например, VS Code) подключаться к браузеру и управлять им. Это открывает широкие возможности для автоматизации.</li>
+        <li><strong>Поддержка современных технологий.</strong> Chrome DevTools быстро внедряет поддержку новых стандартов — WebAssembly, Service Workers, WebSocket, WebGPU и др.</li>
+      </ul>
+      <p>Chrome DevTools особенно ценится за стабильность и богатый набор функций, что делает его универсальным инструментом для фронтенд-разработчиков всех уровней.</p>
+
+      <h3>Mozilla Firefox Developer Tools</h3>
+      <p>Firefox также имеет собственный набор DevTools, изначально созданный на основе популярного расширения Firebug. После прекращения поддержки Firebug в 2017 году все его функции были интегрированы в браузер.</p>
+
+      <h4>Особенности Firefox DevTools:</h4>
+      <ul>
+        <li><strong>Вкладка Inspector.</strong> Отличается наглядным отображением каскадности стилей и вычисленных значений. Поддерживает редактирование CSS-анимаций в реальном времени с визуализацией временных линий.</li>
+        <li><strong>Панель Layout.</strong> Позволяет визуализировать CSS Grid и Flexbox с подсветкой направлений, размеров и промежутков между элементами.</li>
+        <li><strong>Performance и Memory.</strong> Предоставляют инструменты для анализа утечек памяти и профилирования выполнения скриптов.</li>
+        <li><strong>Accessibility Inspector.</strong> Встроенный инструмент для проверки доступности интерфейсов для людей с ограниченными возможностями.</li>
+        <li><strong>Инструменты для сетевых разработчиков.</strong> Firefox DevTools отображает сетевые запросы, включая WebSocket и HTTP/2, и позволяет фильтровать трафик по типу и статусу.</li>
+      </ul>
+      <p>Firefox делает акцент на прозрачности и удобстве восприятия данных. Его DevTools особенно ценят разработчики, которым важно видеть визуальные подсказки при работе с макетами и адаптивными интерфейсами.</p>
+
+      <h3>Microsoft Edge DevTools</h3>
+      <p>Современный Microsoft Edge основан на движке Chromium, поэтому его DevTools во многом совпадают с инструментами Chrome. Однако Microsoft добавила ряд собственных улучшений и интеграций.</p>
+
+      <h4>Ключевые особенности:</h4>
+      <ul>
+        <li><strong>Интеграция с Windows.</strong> Edge DevTools тесно связан с системными инструментами Windows, например, с Visual Studio и PowerShell.</li>
+        <li><strong>3D View.</strong> Уникальная функция визуализации DOM-структуры в виде трёхмерной модели, где можно увидеть вложенность и взаимодействие элементов.</li>
+        <li><strong>Focus Mode и Emulation.</strong> Возможность эмуляции различных устройств, размеров экранов и условий сети.</li>
+        <li><strong>Инструменты для корпоративных пользователей.</strong> Edge поддерживает политики безопасности и совместимости, важные для внутренних корпоративных приложений.</li>
+        <li><strong>Open Source.</strong> Благодаря использованию Chromium, Edge DevTools совместимы с расширениями Chrome и используют ту же архитектуру.</li>
+      </ul>
+      <p>Edge стал популярным инструментом среди веб-разработчиков, ориентированных на платформу Windows, поскольку сочетает в себе мощь Chromium и интеграцию с экосистемой Microsoft.</p>
+
+      <h3>Safari Web Inspector</h3>
+      <p>Safari, основной браузер экосистемы Apple, также имеет собственный набор инструментов разработчика, известный как Web Inspector. Он тесно связан с WebKit и используется разработчиками для тестирования приложений под macOS и iOS.</p>
+
+      <h4>Особенности Safari Web Inspector:</h4>
+      <ul>
+        <li><strong>Инспектор DOM и CSS.</strong> Позволяет анализировать структуру страниц и редактировать стили в реальном времени. Поддерживает визуальное отображение медиа-запросов.</li>
+        <li><strong>Панель Timelines.</strong> Используется для анализа производительности: загрузки ресурсов, обработки событий, рендеринга и памяти.</li>
+        <li><strong>Remote Debugging для iOS.</strong> Разработчик может подключить iPhone или iPad к Mac и отлаживать веб-приложение прямо в Safari.</li>
+        <li><strong>Панель Storage.</strong> Позволяет просматривать куки, localStorage, IndexedDB и другие типы клиентских хранилищ.</li>
+        <li><strong>Интеграция с Xcode.</strong> Web Inspector взаимодействует с инструментами разработки Apple, что делает его незаменимым для разработчиков под iOS.</li>
+      </ul>
+      <p>Safari DevTools менее функционален, чем Chrome или Firefox, но он необходим для тестирования сайтов на устройствах Apple, где важны специфические особенности движка WebKit.</p>
+
+      <h3>Opera Developer Tools</h3>
+      <p>Браузер Opera также основан на Chromium, поэтому его DevTools идентичны инструментам Chrome. Однако Opera добавляет свои панели для анализа энергопотребления, сетевых оптимизаций и визуализации данных. Благодаря компактному интерфейсу Opera часто используется для тестирования легковесных версий сайтов и адаптивных шаблонов.</p>
+
+      <h2 id="testing-debugging">Особенности использования инструментов для тестирования и отладки</h2>
+      <p>DevTools служат не только для визуального анализа, но и для полноценного тестирования и отладки веб-приложений. Рассмотрим ключевые аспекты их применения в этих целях.</p>
+
+      <h3>Отладка JavaScript и логики приложения</h3>
+      <p>Современные DevTools предоставляют мощные средства для работы с JavaScript:</p>
+      <ul>
+        <li><strong>Точки останова (Breakpoints).</strong> Можно приостанавливать выполнение кода при наступлении определённого события — например, при изменении DOM-узла или вызове функции.</li>
+        <li><strong>Пошаговое выполнение.</strong> Разработчик может проходить код построчно, отслеживая значения переменных и стек вызовов.</li>
+        <li><strong>Визуализация контекста выполнения.</strong> Панель Call Stack позволяет видеть цепочку вызовов функций, что упрощает понимание логики программы.</li>
+        <li><strong>Source Maps.</strong> Отладка минифицированных файлов становится возможной благодаря картам исходников, которые восстанавливают оригинальный код.</li>
+      </ul>
+      <p>Такие инструменты позволяют разрабатывать сложные SPA-приложения (Single Page Applications) и находить ошибки, возникающие только в браузерной среде.</p>
+
+      <h3>Тестирование производительности</h3>
+      <p>DevTools предоставляют возможности для измерения времени загрузки страницы, производительности скриптов и рендеринга. Панели Performance, Network и Memory позволяют:</p>
+      <ul>
+        <li>фиксировать временные метки загрузки ресурсов;</li>
+        <li>выявлять долгие или избыточные запросы;</li>
+        <li>измерять использование оперативной памяти;</li>
+        <li>анализировать FPS при анимациях и переходах.</li>
+      </ul>
+      <p>На основании этих данных можно оптимизировать структуру сайта, уменьшить количество обращений к серверу, внедрить кэширование и lazy loading.</p>
+
+      <h3>Проверка адаптивности и совместимости</h3>
+      <p>Панель Device Toolbar (в Chrome, Edge и Firefox) позволяет переключаться между различными типами устройств, моделировать разрешения экранов и масштабирование DPI. Разработчик может протестировать:</p>
+      <ul>
+        <li>адаптивную верстку (Responsive Layout);</li>
+        <li>корректность медиа-запросов;</li>
+        <li>сенсорные события (тач, свайп);</li>
+        <li>поведение при повороте экрана.</li>
+      </ul>
+      <p>Это особенно важно при создании PWA и мобильных веб-приложений, которые должны одинаково работать на смартфонах, планшетах и настольных устройствах.</p>
+
+      <h3>Безопасность и хранение данных</h3>
+      <p>Панель Application/Security помогает тестировать безопасность веб-приложений. Здесь можно:</p>
+      <ul>
+        <li>анализировать куки и JWT-токены;</li>
+        <li>проверять настройки CORS и HTTPS;</li>
+        <li>тестировать работу с sessionStorage и IndexedDB;</li>
+        <li>выявлять утечки данных и незащищённые запросы.</li>
+      </ul>
+      <p>Кроме того, DevTools позволяют проверять корректность настроек Content Security Policy (CSP) и безопасности Service Worker’ов.</p>
+
+      <h3>Инструменты для тестирования доступности (Accessibility)</h3>
+      <p>Современные браузеры включают инспекторы доступности, которые анализируют:</p>
+      <ul>
+        <li>контрастность цветов;</li>
+        <li>наличие alt-тегов для изображений;</li>
+        <li>семантику HTML (заголовки, роли, регионы);</li>
+        <li>совместимость с экранными дикторами.</li>
+      </ul>
+      <p>Например, Firefox и Chrome автоматически подсвечивают ошибки, влияющие на доступность, что помогает создавать инклюзивные интерфейсы.</p>
+
+      <h2 id="real-examples">Примеры применения DevTools в реальных проектах</h2>
+      <p>Рассмотрим, как DevTools применяются на практике при разработке и сопровождении веб-приложений.</p>
+
+      <h3>Пример 1. Оптимизация скорости загрузки страницы</h3>
+      <p>Команда разработчиков крупного интернет-магазина заметила, что время загрузки главной страницы превышает 5 секунд. Используя панель Network, они выявили несколько проблем:</p>
+      <ul>
+        <li>слишком большое количество JS-бандлов;</li>
+        <li>отсутствие кэширования изображений;</li>
+        <li>неоптимизированные запросы к API.</li>
+      </ul>
+      <p>После анализа с помощью Lighthouse были предложены решения: объединение скриптов, внедрение lazy loading и использование современных форматов изображений (WebP). В результате время загрузки сократилось почти вдвое.</p>
+
+      <h3>Пример 2. Отладка интерфейса SPA-приложения</h3>
+      <p>При разработке одностраничного приложения на React разработчики столкнулись с неправильной отрисовкой компонентов. С помощью React Developer Tools и вкладки Elements удалось отследить, какие компоненты перерисовываются слишком часто. После оптимизации жизненного цикла компонентов производительность повысилась на 30%.</p>
+
+      <h3>Пример 3. Проверка адаптивности дизайна</h3>
+      <p>Дизайнер тестировал новый макет сайта на разных устройствах с помощью Device Toolbar в Chrome. Он обнаружил, что элементы меню перекрывают контент на ширине менее 400 пикселей. Благодаря быстрой правке CSS прямо в DevTools проблема была устранена без редактирования исходных файлов.</p>
+
+      <h3>Пример 4. Анализ утечек памяти</h3>
+      <p>В одном из корпоративных приложений наблюдались периодические зависания. С помощью панели Memory разработчики нашли проблему — события не удалялись при размонтировании компонентов, что вызывало утечки памяти. После исправления кода стабильность приложения улучшилась.</p>
+
+      <h3>Пример 5. Тестирование безопасности</h3>
+      <p>При аудите сайта с использованием Security Panel выявлено, что часть ресурсов загружается по незащищённому HTTP. После перехода всех ресурсов на HTTPS и включения политики HSTS сайт прошёл аудит безопасности без ошибок.</p>
+    </div>
+</main>
+
+    <aside class="sidebar">
+  <div class="sidebar-inner">
+    <div class="collapsible" data-id="nav">Навигация по сайту</div>
+    <div class="content" id="navContent">
+      <ul class="sidebar-nav">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="introduction.html">Введение</a></li>
+        <li><a href="functionality.html">Функциональность DevTools</a></li>
+        <li><a href="extensions.html">Расширения и плагины</a></li>
+        <li><a href="impact.html">Влияние DevTools</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="recommendations.html">Рекомендации</a></li>
+        <li><a href="tutorials.html">Видеоуроки</a></li>
+      </ul>
+    </div>
+
+    <div class="collapsible" data-id="res">Полезные ресурсы</div>
+    <div class="content" id="resContent">
+      <ul class="sidebar-resources">
+        <li><a href="https://developer.chrome.com/docs/devtools/" target="_blank">Chrome DevTools Docs</a></li>
+        <li><a href="https://firefox-source-docs.mozilla.org/devtools-user/" target="_blank">Firefox DevTools Docs</a></li>
+        <li><a href="https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/" target="_blank">Edge DevTools Docs</a></li>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 DevTools Guide. Все права защищены.</p>
+      <ul>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 10v6M7 16V4M12 16V7"/>
+            <circle cx="18" cy="6" r="3"/>
+            <circle cx="7" cy="18" r="3"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <a href="https://vk.com/salomorja" target="_blank">VK</a>
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14"/>
+            <circle cx="12" cy="12" r="10"/>
+          </svg>
+          <a href="https://сли.рф/" target="_blank">СЛИ</a>
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <a href="mailto:kundenis3@gmail.com">kundenis3@gmail.com</a>
+        </li>
+        <li>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/burger.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

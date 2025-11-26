@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <link rel="stylesheet" href="https://unpkg.com/mustard-ui@latest/dist/css/mustard-ui.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTools Guide — Введение</title>
+  
+    <link rel="stylesheet" href="css/custom.css">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="header-container container">
+<button id="themeToggle" class="theme-btn">🌓</button>
+      <a href="index.html" class="logo" style="font-family:Lobster, cursive; font-size:32px;">DevTools Guide</a>
+      
+      
+
+<nav class="nav" id="mainNav">
+<div class="header-menu-button" id="menuBtn">☰</div>
+
+        <ul>
+          <li><a href="introduction.html">Введение</a></li>
+          <li><a href="functionality.html">Функциональность DevTools</a></li>
+          <li><a href="extensions.html">Расширения и плагины</a></li>
+          <li><a href="impact.html">Влияние DevTools и плагинов на эффективность разработки</a></li>
+          <li><a href="recommendations.html">Рекомендации для оптимизации рабочего процесса</a></li>
+          <li><a href="comparison.html">Сравнение возможностей</a></li>
+          <li><a href="tutorials.html">Видеоуроки</a></li>
+        </ul></div></div>
+      </nav>
+      
+      
+    </div>
+  </header>
+
+  <div class="page-layout container">
+    <main class="main-content">
+<div class="container">
+      <h1>Введение в инструменты разработчика в браузерах</h1>
+
+      <h2 id="definition">Определение и назначение DevTools</h2>
+      <p>Инструменты разработчика (Developer Tools, или сокращённо DevTools) — это интегрированные в современные веб-браузеры программные средства, предназначенные для анализа, отладки и оптимизации веб-приложений. Они позволяют разработчику наблюдать внутреннюю структуру веб-страницы, контролировать выполнение скриптов, измерять производительность и выявлять ошибки в верстке, стилях или логике приложения.</p>
+
+      <h2 id="history">Краткая история развития инструментов для веб-разработки</h2>
+      <p>История DevTools неразрывно связана с эволюцией самого веба. В первые годы существования интернета веб-страницы представляли собой статические документы — набор HTML-файлов с минимумом стилей и практически без интерактивности. Разработчикам того времени хватало обычного текстового редактора и простого браузера, чтобы проверить отображение страницы.</p>
+
+      <h3 id="early-stage">Ранний этап: 1990-е – начало 2000-х</h3>
+      <p>Первым шагом к интерактивным DevTools можно считать появление расширений для Internet Explorer и Mozilla Firefox, которые позволяли просматривать HTML-структуру страницы. В частности, большое влияние оказало расширение Firebug, выпущенное в 2006 году. Оно стало настоящей революцией в веб-разработке: предоставило визуальную панель для анализа DOM, редактирования CSS и отладки JavaScript в реальном времени.</p>
+
+      <h3 id="integration-stage">Этап интеграции: 2010-е годы</h3>
+      <p>Следующим важным шагом стало встраивание DevTools непосредственно в браузеры. Google Chrome одним из первых внедрил встроенные Developer Tools, основанные на движке WebKit Inspector. Вслед за ним аналогичные инструменты появились в Safari, Opera и Microsoft Edge.</p>
+
+      <h3 id="modern-stage">Современный этап: 2020-е годы</h3>
+      <p>Сегодня DevTools — это высокотехнологичные комплексы, тесно интегрированные с экосистемами веб-разработки. Они поддерживают не только стандартные языки (HTML, CSS, JavaScript), но и современные технологии вроде TypeScript, React, Angular, Vue, WebAssembly и даже Progressive Web Apps.</p>
+
+      <h2 id="capabilities">Основные возможности DevTools в современных браузерах</h2>
+      <p>Современные DevTools представляют собой мощный набор панелей и инструментов, каждая из которых отвечает за определённый аспект анализа веб-страницы. Рассмотрим основные из них подробнее.</p>
+
+      <h3 id="elements">Панель Elements (или Inspector)</h3>
+      <figure>
+        <img 
+          src="images/elements.png" 
+          alt="Панель Elements — просмотр и редактирование DOM" 
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="600"
+          sizes="(max-width: 767px) 100vw, 50vw"
+          style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <figcaption>Панель Elements — просмотр и редактирование DOM</figcaption>
+      </figure>
+      <p>Эта панель предназначена для просмотра и редактирования структуры HTML и связанных с ней стилей. Разработчик может:</p>
+      <ul>
+        <li>изменять элементы DOM прямо в браузере;</li>
+        <li>добавлять и удалять узлы;</li>
+        <li>изменять классы, атрибуты и значения;</li>
+        <li>мгновенно видеть результат изменений в окне просмотра страницы.</li>
+      </ul>
+
+      <h3 id="console">Панель Console</h3>
+      <figure>
+        <img 
+          src="images/console.png" 
+          alt="Панель Console — вывод ошибок и выполнение JS" 
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="600"
+          sizes="(max-width: 767px) 100vw, 50vw"
+          style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <figcaption>Панель Console — вывод ошибок и выполнение JS</figcaption>
+      </figure>
+      <p>Console — это место для взаимодействия с JavaScript-кодом. Здесь отображаются сообщения об ошибках, предупреждения, результаты выражений и логирование с помощью console.log(). Разработчик может вводить команды вручную, проверять функции и выполнять фрагменты кода в контексте открытой страницы.</p>
+
+      <h3 id="network">Панель Network</h3>
+      <figure>
+        <img 
+          src="images/network.png" 
+          alt="Панель Network — анализ сетевых запросов" 
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="600"
+          sizes="(max-width: 767px) 100vw, 50vw"
+          style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <figcaption>Панель Network — анализ сетевых запросов</figcaption>
+      </figure>
+      <p>Панель Network отображает все сетевые запросы, выполняемые страницей: HTML, CSS, JS, изображения, API-вызовы и т. д. Для каждого запроса можно увидеть:</p>
+      <ul>
+        <li>URL и метод (GET, POST и др.);</li>
+        <li>код ответа сервера;</li>
+        <li>время загрузки;</li>
+        <li>размер переданных данных;</li>
+        <li>заголовки запросов и ответов.</li>
+      </ul>
+
+      <h3 id="performance">Панель Performance</h3>
+      <figure>
+        <img 
+          src="images/performance.png" 
+          alt="Панель Performance — профилирование скорости загрузки" 
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="600"
+          sizes="(max-width: 767px) 100vw, 50vw"
+          style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <figcaption>Панель Performance — профилирование скорости загрузки</figcaption>
+      </figure>
+      <p>Вкладка Performance позволяет измерить производительность сайта в динамике. После записи сессии разработчик получает визуализацию времени, затраченного на загрузку, выполнение скриптов, рендеринг и перерисовку элементов. Здесь можно увидеть, какие функции вызываются чаще всего, какие операции занимают больше всего ресурсов, и где возникают задержки.</p>
+
+      <h3 id="sources">Панель Sources</h3>
+      <p>Эта панель используется для отладки JavaScript-кода. Она позволяет устанавливать точки останова, выполнять код пошагово, просматривать стек вызовов и значения переменных. В некоторых браузерах есть даже поддержка отладки TypeScript и отображения исходных карт (source maps), что облегчает работу с минифицированными файлами.</p>
+
+      <h3 id="application">Панель Application</h3>
+      <p>Application — это раздел для анализа и управления данными, хранимыми на стороне клиента. Сюда относятся:</p>
+      <ul>
+        <li>куки (cookies);</li>
+        <li>localStorage и sessionStorage;</li>
+        <li>базы данных IndexedDB;</li>
+        <li>кэш (Cache Storage);</li>
+        <li>сервис-воркеры и манифесты PWA.</li>
+      </ul>
+      <p>Понимание этих данных помогает контролировать, как приложение взаимодействует с пользователем, какие данные сохраняет и как они используются при последующих загрузках.</p>
+
+      <h3 id="security">Панель Security</h3>
+      <p>Панель безопасности отображает информацию о сертификатах, протоколах и защищённости соединения. Она помогает выявить смешанное содержимое (mixed content), неправильные сертификаты и другие потенциальные угрозы безопасности.</p>
+
+      <h3 id="lighthouse">Панель Lighthouse / Audits</h3>
+      <figure>
+        <img 
+          src="images/lighthouse.png" 
+          alt="Панель Lighthouse — автоматический аудит сайта" 
+          loading="lazy"
+          decoding="async"
+          width="1200"
+          height="600"
+          sizes="(max-width: 767px) 100vw, 50vw"
+          style="max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <figcaption>Панель Lighthouse — автоматический аудит сайта</figcaption>
+      </figure>
+      <p>Многие современные браузеры, особенно Chrome, включают встроенный инструмент Lighthouse, который автоматически анализирует сайт по множеству критериев: производительность, доступность, SEO, прогрессивность (PWA) и лучшие практики. Lighthouse генерирует отчёт с рекомендациями, которые помогают улучшить качество сайта и его рейтинг в поисковых системах.</p>
+    </div>
+</main>
+
+    <aside class="sidebar">
+  <div class="sidebar-inner">
+    <div class="collapsible" data-id="nav">Навигация по сайту</div>
+    <div class="content" id="navContent">
+      <ul class="sidebar-nav">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="introduction.html">Введение</a></li>
+        <li><a href="functionality.html">Функциональность DevTools</a></li>
+        <li><a href="extensions.html">Расширения и плагины</a></li>
+        <li><a href="impact.html">Влияние DevTools</a></li>
+        <li><a href="comparison.html">Сравнение</a></li>
+        <li><a href="recommendations.html">Рекомендации</a></li>
+        <li><a href="tutorials.html">Видеоуроки</a></li>
+      </ul>
+    </div>
+
+    <div class="collapsible" data-id="res">Полезные ресурсы</div>
+    <div class="content" id="resContent">
+      <ul class="sidebar-resources">
+        <li><a href="https://developer.chrome.com/docs/devtools/" target="_blank">Chrome DevTools Docs</a></li>
+        <li><a href="https://firefox-source-docs.mozilla.org/devtools-user/" target="_blank">Firefox DevTools Docs</a></li>
+        <li><a href="https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/" target="_blank">Edge DevTools Docs</a></li>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 DevTools Guide. Все права защищены.</p>
+      <ul>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 10v6M7 16V4M12 16V7"/>
+            <circle cx="18" cy="6" r="3"/>
+            <circle cx="7" cy="18" r="3"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <a href="https://vk.com/salomorja" target="_blank">VK</a>
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5v14M5 12h14"/>
+            <circle cx="12" cy="12" r="10"/>
+          </svg>
+          <a href="https://сли.рф/" target="_blank">СЛИ</a>
+        </li>
+        <li>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <a href="mailto:kundenis3@gmail.com">kundenis3@gmail.com</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/burger.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
